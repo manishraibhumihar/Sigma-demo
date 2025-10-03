@@ -1,0 +1,63 @@
+#box{
+    height: 100px;
+    width: 1000px;
+    display: flex;
+    background-color: yellow;
+    animation: widthAnimation 10s ease-in 1s infinite normal;
+
+}
+@keyframes widthAnimation{
+    from{
+        width: 5px;
+        background-color: orangered;
+        
+    }
+    to{
+        width: 1500px;
+        background-color: orangered;
+        
+    }
+
+}
+#box2{
+    height: 100px;
+    width: 1000px;
+    display: flex;
+    background-color: white;
+    animation: colorAnimation 10s ease-in 1s infinite normal;
+
+}
+@keyframes colorAnimation{
+    from{
+        width: 5px;
+        background-color: white;
+        
+    }
+    to{
+        width: 1500px;
+        background-color: white;
+        
+    }
+    
+}
+#box3{
+    height: 100px;
+    width: 1000px;
+    display: flex;
+    background-color: white;
+    animation: color1Animation 10s ease-in 1s infinite normal;
+
+}
+@keyframes color1Animation{
+    from{
+        width: 5px;
+        background-color:green;
+        
+    }
+    to{
+        width: 1500px;
+        background-color: green;
+        
+    }
+    
+}

@@ -1,0 +1,124 @@
+/* * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+} */
+/* 
+body {
+    font-family: Arial, sans-serif;
+} */
+
+.container {
+    display: grid;
+    grid-template-rows: repeat(12, 1fr);
+    grid-template-columns: repeat(12, 1fr);
+    gap: 10px;
+    height: 500px;
+    padding: 10px;
+}
+
+.header {
+    grid-column: span 12;
+    grid-row: span 1;
+    background-color: black;
+    text-align: center;
+    color: white;
+}
+.sidebar{
+    grid-column: span 3;
+    grid-row: span 10;
+    background-color: blue;
+    text-align: center;
+}
+.navigation{
+    grid-column:span 9;
+    grid-row:span 1;
+    background-color: red;
+    text-align: center;
+    color: white;
+}
+.main{
+    grid-column:span 6;
+    grid-row:span 9;
+    background-color: yellow;
+    text-align:center;
+
+}
+.ads{
+    grid-column:span 3;
+    grid-row:span 9;
+    background-color: pink;
+    text-align: center;
+}
+.footer{
+    grid-column:span 12;
+    grid-row:span 1;
+    background-color: black;
+    text-align: center;
+    color: white;
+}
+.out{
+    display: grid;
+    grid-template-columns: repeat(12 ,1fr);
+    grid-template-rows: repeat(12,1fr);
+    gap: 10px;
+    padding: 10px;
+    height: 500px;
+}
+.hed{
+    grid-column: span 12;
+    grid-row:span 1;
+    background-color: black;
+    text-align: center;
+    color: white;
+}
+.nav{
+    grid-column:span 12;
+    grid-row:span 1;
+    background-color: red;
+    text-align: center;
+}
+.side{
+    grid-column:span 3;
+    grid-row:span 9;
+    background-color:yellow;
+    text-align: center;
+}
+.main1{
+    grid-column:span 9;
+    grid-row:span 9;
+    background-color: blue;
+    text-align:center;
+    color:white;
+}
+.ads1{
+    grid-column:span 3;
+    grid-row:span 1;
+    background-color: pink;
+    text-align:center;
+}
+.foot{
+    grid-column:span 9;
+    grid-row: span 1;
+    background-color: orange;
+    text-align: center;
+    color: black;
+
+}
+.loader{
+    background-color: yellow;
+    border:16px solid black;
+    border-top:16px solid red;
+    border-radius:50%;
+    width:120px;
+    height:120px;
+    animation:spin 2s linear infinite;
+}
+@keyframes spin{
+    0%{
+       transform: rotate(0deg);
+    }
+    100%{
+        transform: rotate(360deg);
+    }
+}

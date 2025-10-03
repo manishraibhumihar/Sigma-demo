@@ -1,0 +1,54 @@
+body{
+    text-align: center;
+}
+
+
+.div1{
+    height: 100px;
+    width: 100px;
+    background-color: yellow;
+    border: 3px solid black;
+    border-radius: 10px;
+    margin: 10px;
+
+}
+.div2{
+    height: 100px;
+    width: 100px;
+    background-color:red;
+    border: 3px solid black;
+    border-radius: 10px;
+    margin: 10px;
+
+}
+.div3{
+    height: 100px;
+    width: 100px;
+    background-color: purple;
+    border: 3px solid black;
+    border-radius: 10px;
+    margin: 10px;
+
+}
+.div4{
+    height: 100px;
+    width: 100px;
+    background-color: blue;
+    border: 3px solid black;
+    border-radius: 10px;
+    margin: 10px;
+
+}
+
+.box{
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+}
+.userFlash{
+    background-color: green;
+}
+.flash{
+
+    background-color: white;
+}

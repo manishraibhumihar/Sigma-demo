@@ -1,0 +1,29 @@
+h1{
+    text-align: center;
+}
+#out{
+    text-align: center;
+    border: 2px solid black;
+    height: 500px;
+    width: 80%;
+    margin: 10px auto;
+    display: flex;
+    flex-direction: column;
+}
+#out div{
+    height: 100px;
+    width: 300px;
+    text-align: center;
+    color: white;
+    font-size: 30px;
+}
+#hh1{
+    border: 2px solid black;
+    background-color: black;
+}
+#hh2{
+    height: 50px;
+    width: 50px;
+    background-color: white;
+    margin-top:50% ;
+}

@@ -1,0 +1,21 @@
+/* div{
+    height: 200px;
+    width: 400px;
+    background-color: pink
+}
+ul{
+    background-color: blue;
+}
+
+li{
+    background-color: green;
+} */
+
+.todo{
+    text-align: center;
+    margin-left: 600px;
+    height: fit-content;
+    width: 300px;
+    background-color: black;
+
+}
